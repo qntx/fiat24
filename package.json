@@ -26,17 +26,17 @@
     "prepare": "vp config"
   },
   "devDependencies": {
-    "@microsoft/api-extractor": "7.60.1",
+    "@microsoft/api-extractor": "7.60.2",
     "@qntx/oxfmt": "1.1.1",
     "@qntx/oxlint": "1.1.1",
     "@qntx/tsconfig": "1.0.1",
-    "@types/node": "26.6.6",
-    "@vitest/coverage-v8": "5.1.0",
+    "@types/node": "26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
     "bumpp": "12.3.0",
     "typescript": "7.0.2",
-    "viem": "2.58.4",
+    "viem": "2.58.8",
     "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8000",
-    "vite-plus": "1.7.0"
+    "vite-plus": "1.8.0"
   },
   "overrides": {
     "minimatch": "11.0.4",

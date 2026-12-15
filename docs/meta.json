@@ -1,0 +1,5 @@
+{
+  "title": "fiat24",
+  "description": "Documentation for the fiat24 TypeScript SDK repository.",
+  "pages": ["index", "commands", "layout", "live-verify"]
+}

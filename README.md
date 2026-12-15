@@ -2,37 +2,9 @@
 
 # fiat24
 
-An unofficial, wallet-independent TypeScript SDK for the Fiat24 protocol on Arbitrum One: [`@qntx/fiat24`](packages/fiat24) on npm.
+fiat24 is an unofficial, wallet-independent TypeScript SDK for the Fiat24 protocol on Arbitrum One.
 
-> **0.1.0 is the first release.** All layers are implemented: `abi`, `core`, `deployments`, `calls`, `events`, `chain` (including the `fiat24PublicActions` viem decorator), `api` (the REST client with session grants) and `flows` (resumable transfer, exchange, payout, card, onboarding and top-up flows). See the [package README](packages/fiat24/README.md) for usage, host obligations and residual risks.
-
-This project is not affiliated with or endorsed by SR Saphirstein AG. "Fiat24" is used only to identify the protocol the SDK talks to; no partnership is claimed.
-
-## Layout
-
-```text
-packages/fiat24/  @qntx/fiat24 — platform-neutral TypeScript SDK, layered
-                  (abi, core, deployments, calls, events, chain, api,
-                  flows), one subpath export per layer
-data/             verified protocol ABIs (data/abis), the on-chain-verified
-                  deployment table (data/deployments.json) and per-contract
-                  provenance (data/SOURCE.md)
-vectors/          shared test vectors produced by independent oracles
-scripts/          repository tooling: gen.ts, version checks, API reports,
-                  live-verify.ts (owner-run read-only live check, see
-                  docs/live-verify.md)
-.github/          workflows, rulesets (protection as code), CODEOWNERS
-```
-
-## Commands
-
-```bash
-bun install
-bun run lint && bun run typecheck && bun run build && bun run test
-bun run check:pkg
-```
-
-The contributor invariants and the full local gate live in [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md). Changes are tracked in [CHANGELOG.md](CHANGELOG.md).
+User documentation lives in [docs/](docs/); changes are tracked in [CHANGELOG.md](CHANGELOG.md); contributor rules live in [AGENTS.md](AGENTS.md).
 
 ## License
 

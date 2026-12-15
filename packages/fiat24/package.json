@@ -100,7 +100,7 @@
     "fast-check": "4.10.3",
     "publint": "0.3.25",
     "typescript": "7.0.2",
-    "viem": "2.58.4",
+    "viem": "2.58.10",
     "vite-plus": "1.7.0"
   },
   "peerDependencies": {

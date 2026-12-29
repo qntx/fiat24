@@ -106,13 +106,13 @@ async function ethCallRaw(
   });
   const body: unknown = await res.json();
   if (typeof body === "object" && body !== null) {
-    if ("result" in body && typeof body["result"] === "string") {
-      return { result: body["result"] as Hex };
+    if ("result" in body && typeof body.result === "string") {
+      return { result: body.result as Hex };
     }
-    if ("error" in body && typeof body["error"] === "object" && body["error"] !== null) {
-      const error = body["error"] as Record<string, unknown>;
-      if (typeof error["data"] === "string") {
-        return { revert: error["data"] as Hex };
+    if ("error" in body && typeof body.error === "object" && body.error !== null) {
+      const error = body.error as { data?: unknown };
+      if (typeof error.data === "string") {
+        return { revert: error.data as Hex };
       }
     }
   }

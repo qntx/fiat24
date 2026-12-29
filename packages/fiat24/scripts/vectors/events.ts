@@ -250,7 +250,6 @@ function buildCases(): { recorded: unknown[]; synthetic: unknown[] } {
 
   // Synthetic Adviced (none on chain in 80M blocks).
   {
-    const event = eventOf("card", "Adviced");
     const sender = "0x1111111111111111111111111111111111111111";
     const data = cast([
       "abi-encode",
@@ -291,7 +290,6 @@ function buildCases(): { recorded: unknown[]; synthetic: unknown[] } {
         },
       },
     });
-    void event;
   }
 
   // Synthetic CashDepositNOK (depositAccount 9103, Fiat24Token.sol:100-107).

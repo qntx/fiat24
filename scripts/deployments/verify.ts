@@ -272,16 +272,16 @@ export async function verify(
   const dF24 = await read<number>(f24Abi, deployments.f24.address, "decimals");
   check(
     "F24.decimals",
-    `${DECIMALS["F24"]}`,
+    `${DECIMALS.F24}`,
     dF24 === undefined ? missing : String(dF24),
-    dF24 === DECIMALS["F24"],
+    dF24 === DECIMALS.F24,
   );
   const dUsdc = await read<number>(erc20Abi, deployments.usdc, "decimals");
   check(
     "USDC.decimals",
-    `${DECIMALS["USDC"]}`,
+    `${DECIMALS.USDC}`,
     dUsdc === undefined ? missing : String(dUsdc),
-    dUsdc === DECIMALS["USDC"],
+    dUsdc === DECIMALS.USDC,
   );
 
   const thirtyDays = await read<bigint>(accountAbi, account.proxy, "THIRTYDAYS");

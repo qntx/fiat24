@@ -48,7 +48,7 @@ export async function checkTransfer(
     typeof to !== "object" ||
     to === null ||
     "address" in to === "tokenId" in to ||
-    ("tokenId" in to && typeof to["tokenId"] !== "bigint")
+    ("tokenId" in to && typeof to.tokenId !== "bigint")
   ) {
     throw new Fiat24Error("invalid-argument", "invalid argument");
   }

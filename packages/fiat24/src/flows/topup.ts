@@ -183,7 +183,7 @@ async function mainGuard(
 ): Promise<void> {
   const { quote } = state;
   if (quote === undefined) {
-    return invalidState();
+    invalidState();
   }
   const fresh = await txPrelude(client, deployment, state, at);
   await quotedGuards(client, deployment, state, at, fresh.outputAmount);

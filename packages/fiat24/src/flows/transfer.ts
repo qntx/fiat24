@@ -57,8 +57,8 @@ export function startTransfer(input: {
     to === null ||
     "address" in to === "tokenId" in to ||
     ("address" in to &&
-      (typeof to["address"] !== "string" || !isAddress(to["address"], { strict: false }))) ||
-    ("tokenId" in to && typeof to["tokenId"] !== "bigint")
+      (typeof to.address !== "string" || !isAddress(to.address, { strict: false }))) ||
+    ("tokenId" in to && typeof to.tokenId !== "bigint")
   ) {
     throw new Fiat24Error("invalid-argument", "invalid argument");
   }

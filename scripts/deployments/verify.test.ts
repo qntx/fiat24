@@ -124,11 +124,11 @@ function fixture(patch?: (r: Responses) => void): Responses {
   }
   r.set(
     `eth_call|${callKey(deployments.f24.address, f24Abi, "decimals")}`,
-    encodeAbiParameters([{ type: "uint8" }], [DECIMALS["F24"]]),
+    encodeAbiParameters([{ type: "uint8" }], [DECIMALS.F24]),
   );
   r.set(
     `eth_call|${callKey(deployments.usdc, erc20Abi, "decimals")}`,
-    encodeAbiParameters([{ type: "uint8" }], [DECIMALS["USDC"]]),
+    encodeAbiParameters([{ type: "uint8" }], [DECIMALS.USDC]),
   );
   r.set(
     `eth_call|${callKey(account.proxy, accountAbi, "THIRTYDAYS")}`,

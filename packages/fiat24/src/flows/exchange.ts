@@ -184,7 +184,7 @@ async function mainGuard(
 ): Promise<void> {
   const { quote } = state;
   if (quote === undefined) {
-    return invalidState();
+    invalidState();
   }
   const fresh = await quotedGuards(client, deployment, state, at);
   const allowance = await getAllowance(client, {
